@@ -1,6 +1,6 @@
 # Road to Legend — Football Engine
 
-**Public v0.1.0 · MIT (engine code only)**
+**Public v0.2.0 · MIT (engine code only)**
 
 A compact football simulation library extracted from the actual Road to Legend v24 codebase. It separates match mechanics from the game's rendering, branding, career interface and asset packs. Use it to prototype a sports simulation or validate a game's match logic without a graphics engine.
 
@@ -36,6 +36,19 @@ console.log(FootballRules.classifyOutOfPlay({x: 0, z: 35, lastTouchTeam: 0}));
 
 The same seed and inputs produce the same events. Ratings and probabilities are game heuristics, not real-world predictions.
 
+## TypeScript support
+
+Version 0.2 adds bundled declaration types for all four engine module objects, along with a strict TypeScript consumer example. No runtime dependency was introduced.
+
+For development, install the pinned, dev-only compiler and run:
+
+```sh
+npm ci
+npm run check:types
+```
+
+See [examples/typed-consumer.mts](examples/typed-consumer.mts). When you use this package from a local checkout, TypeScript resolves the declarations automatically. The library is available from source only, not the npm registry.
+
 ## What is inside
 
 | Module | Responsibilities |
@@ -59,7 +72,7 @@ New to the engine? Use the [five-minute testing guide](TESTING.md). Real bug rep
 
 ## Development
 
-Run `npm test` after changes. The GitHub Actions workflow runs the regression suite and CLI demo against Node 20, 22 and 24. Check the [current workflow status](https://github.com/adigoat2005-tech/road-to-legend-football-engine/actions). See [CONTRIBUTING](CONTRIBUTING.md) for a short development guide. `docs/source-provenance.json` records the exact recovered source hashes and changes.
+Run `npm test` after changes. The GitHub Actions workflow runs 58 regression tests, the CLI demo and strict type checks against Node 20, 22 and 24. Check the [current workflow status](https://github.com/adigoat2005-tech/road-to-legend-football-engine/actions). See [CONTRIBUTING](CONTRIBUTING.md) for a short development guide. `docs/source-provenance.json` records the exact recovered source hashes and changes.
 
 ## License and scope
 

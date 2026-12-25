@@ -1,16 +1,27 @@
 {
   "name": "road-to-legend-football-engine",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "license": "MIT",
   "description": "Dependency-free football simulation logic extracted from Road to Legend v24",
   "type": "module",
-  "exports": "./src/index.js",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
   "engines": {
     "node": ">=20"
   },
   "scripts": {
     "test": "node --test",
-    "demo": "node examples/simulate.mjs"
+    "demo": "node examples/simulate.mjs",
+    "check:types": "tsc --noEmit --strict --module NodeNext --moduleResolution NodeNext --target ES2022 examples/typed-consumer.mts"
+  },
+  "types": "./src/index.d.ts",
+  "devDependencies": {
+    "typescript": "5.9.3"
   }
 }

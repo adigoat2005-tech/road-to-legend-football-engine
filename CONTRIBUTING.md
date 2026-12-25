@@ -12,7 +12,7 @@ Road to Legend Football Engine is an early public, MIT-licensed, dependency-free
 ## Make a change
 
 1. Fork the repository, clone your fork and create a focused branch.
-2. Run `npm test` and `npm run demo -- fixture-001` before editing.
+2. Run `npm test` and `npm run demo -- fixture-001` before editing. Run `npm ci` and `npm run check:types` for TypeScript declarations.
 3. Implement one improvement and add a relevant regression test. If changing the browser demo, test its affected controls and describe your browser/device.
 4. Run the tests again and open a pull request. Link a related issue when there is one. Explain API or behavior changes and known limitations.
 
@@ -23,7 +23,7 @@ These are scoped opportunities, not claimed failures unless reproduced:
 - **Mobile compatibility**: test the Engine Lab on a real Android or iOS browser. Document a specific observed result and screen size; if something breaks, propose a minimal fix.
 - **Keyboard accessibility**: verify focus order, visible focus, and tab navigation. Provide the exact keystrokes and expected/actual results.
 - **Boundary coverage**: add mirrored and near-line rules cases not already covered by `test/engine.test.js`, with clear expectations.
-- **Developer ergonomics**: propose TypeScript declaration coverage for the documented API and verify a small consumer example.
+- **Developer ergonomics**: extend the existing TypeScript consumer examples for experimental helpers and verify type contracts.
 
 Keep the four engine modules separate from rendering and external assets. Include only code and media you can license under applicable terms. No secrets, personal information, protected game assets, or copied code without attribution. Do not submit trivial, automated or artificially split changes to inflate contribution counts.
 
