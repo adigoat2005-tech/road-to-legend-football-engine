@@ -1,8 +1,14 @@
 # Road to Legend — Football Engine
 
-**Release candidate · v0.1.0 · MIT (engine code only)**
+**Public v0.1.0 · MIT (engine code only)**
 
 A compact football simulation library extracted from the actual Road to Legend v24 codebase. It separates match mechanics from the game's rendering, branding, career interface and asset packs. Use it to prototype a sports simulation or validate a game's match logic without a graphics engine.
+
+## Interactive browser demo
+
+Open the [Engine Lab](https://adigoat2005-tech.github.io/road-to-legend-football-engine/) to explore seeded matches, six tactical shapes, shootouts, and game-rule decisions in your browser. This demo runs the same four engine modules directly, with no server or external assets.
+
+To run the demo locally, serve this repository from a static HTTP server (for example, `python -m http.server 8000`), then visit `http://localhost:8000/`.
 
 ## Quick start
 
@@ -49,8 +55,8 @@ See [API notes](docs/API.md) for example calls, return values and limits. See [r
 
 ## Development
 
-Run `npm test` after changes. The included GitHub Actions workflow can run checks on Node 20, 22 and 24 after authorized publication. Only the local Node version has been tested so far. See [CONTRIBUTING](CONTRIBUTING.md) for a short development guide. `docs/source-provenance.json` records the exact recovered source hashes and changes.
+Run `npm test` after changes. The GitHub Actions workflow runs the regression suite and CLI demo against Node 20, 22 and 24. Check the [current workflow status](https://github.com/adigoat2005-tech/road-to-legend-football-engine/actions). See [CONTRIBUTING](CONTRIBUTING.md) for a short development guide. `docs/source-provenance.json` records the exact recovered source hashes and changes.
 
 ## License and scope
 
-The eligible original engine code and accompanying documentation are licensed under [MIT](LICENSE); public-domain algorithm sources are acknowledged in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The full Road to Legend game, its original assets and unrelated creative works are not part of this license or release. The engine has been prepared as a private release candidate; no public repository or npm package has been published. `private: true` remains enabled to prevent accidental npm publishing. This draft is not a claim of acceptance into any funding or subscription program.
+The eligible original engine code and accompanying documentation are licensed under [MIT](LICENSE); public-domain algorithm sources are acknowledged in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The full Road to Legend game, its original assets and unrelated creative works are not part of this license or release. The engine source is public on GitHub; no npm package has been published. `private: true` remains enabled to prevent accidental npm publishing.
