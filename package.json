@@ -1,0 +1,16 @@
+{
+  "name": "road-to-legend-football-engine",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Dependency-free football simulation logic extracted from Road to Legend v24",
+  "type": "module",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/simulate.mjs"
+  }
+}
