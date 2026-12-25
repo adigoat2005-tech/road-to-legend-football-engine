@@ -2,6 +2,10 @@
 
 Import `FootballRules`, `MatchRules`, `TacticalAI`, and `GoalkeeperPhysics` from `src/index.js`. The module objects are frozen and have no external dependency. The examples use Node ES modules. Methods not listed below are available on the corresponding exported object but are still experimental; consult source before integrating them.
 
+## TypeScript
+
+Version 0.2.0 bundles `src/index.d.ts`; the package exports resolve it automatically when using TypeScript NodeNext or compatible tooling. See [the typed consumer example](../examples/typed-consumer.mts). TypeScript is dev-only and is not needed to run the JavaScript modules. Declaration types describe inputs and outputs but do not enforce numeric ranges at runtime; continue to validate inputs. Experimental helpers are typed but remain subject to change.
+
 ## Typical methods
 
 | Call | Return / behavior |
