@@ -1,0 +1,17 @@
+{
+  "baseline": "Road to Legend published Site v24",
+  "archive_member_sha256": {
+    "football-rules.js": "0d098a2d299c24ae687a190e3d682eb7c77e6ee1bebe163aa5f70f800ac64643",
+    "match-rules.js": "9dbd08560d3c4e30c9b563382af95f2b6f2c37d57f18c3bcb81d4d2b4be8e369",
+    "goalkeeper-physics.js": "924ec2024514314aace058602e51613f6ccb4337ad55ef0e784de2fc70c9ce89",
+    "tactical-ai.js": "e98ebab238095ba35db2b6543eb729cc7b513ec18f53a69c52766e46048ac1f6"
+  },
+  "scope": "Four logic files from the recovered source ZIP; no vendor code, images, music, photos, branding, mocap, APK, or private deployment configuration copied. These hashes show source lineage, not legal ownership.",
+  "changes": [
+    "ES module exports/imports",
+    "Removed identical duplicate validateSubstitution definition",
+    "Corrected contradictory comment about first-half defending team",
+    "Added algorithm provenance notices and matching source comment",
+    "Engine-only MIT license and package metadata approved"
+  ]
+}
