@@ -53,6 +53,10 @@ Pitch positions use metres: X runs along the pitch, Z across, Y upwards. The 105
 
 See [API notes](docs/API.md) for example calls, return values and limits. See [release review](docs/RELEASE_REVIEW.md) for the evidence and remaining checks.
 
+## Test or contribute
+
+New to the engine? Use the [five-minute testing guide](TESTING.md). Real bug reports, device compatibility feedback and focused improvements are welcome. Read the [contributor guide](CONTRIBUTING.md) before opening a pull request.
+
 ## Development
 
 Run `npm test` after changes. The GitHub Actions workflow runs the regression suite and CLI demo against Node 20, 22 and 24. Check the [current workflow status](https://github.com/adigoat2005-tech/road-to-legend-football-engine/actions). See [CONTRIBUTING](CONTRIBUTING.md) for a short development guide. `docs/source-provenance.json` records the exact recovered source hashes and changes.
